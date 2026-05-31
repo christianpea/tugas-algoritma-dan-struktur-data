@@ -1,6 +1,8 @@
 from dataclasses import dataclass
 from collections import deque
 from typing import Optional
+
+
 @dataclass
 class Kendaraan:
     plat: str
@@ -9,6 +11,7 @@ class Kendaraan:
     jam_keluar: Optional[int] = None
     lama_parkir: int = 0
     biaya: int = 0
+
 
 class SistemParkir:
     TARIF = {
